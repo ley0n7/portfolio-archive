@@ -83,7 +83,7 @@ H&M의 `price`는 실제 통화 가격이 아니라, 비공개 공통 계수로 
 
 ## 5. 재현성, 산출물과 해석의 한계
 
-가상 재고 생성 방식 식별자는 **`virtual_stock_from_hm_sales`**이며, 랜덤 시드는 **20261105**로 고정했다. 같은 입력 데이터와 생성 규칙, 같은 시드를 사용하면 같은 가상 재고를 다시 생성할 수 있다. 생성 로직은 **`fashion_planner_inventory/synthetic.py`**의 **`build_stock()`**에, 네 지표의 순위 가중치(각 0.25)는 **`fashion_planner_inventory/overstock.py`**의 `WEIGHTS`에 정의되어 있다.
+가상 재고 생성 방식 식별자는 `virtual_stock_from_hm_sales`이며, 랜덤 시드는 **20261105**로 고정했다. 같은 입력 데이터와 생성 규칙, 같은 시드를 사용하면 같은 가상 재고를 다시 생성할 수 있다. 생성 로직은 `fashion_planner_inventory/synthetic.py`의 `build_stock()`에, 네 지표의 순위 가중치(각 0.25)는 **`fashion_planner_inventory/overstock.py`**의 `WEIGHTS`에 정의되어 있다.
 
 첨부 자료에 기록된 생성 결과는 **의류 79,178개, 재고 중앙값 42개, 평균 판매율 0.61**이다. 이는 가상 데이터의 분포를 설명하는 수치이며 실제 H&M 재고 현황이나 판매 성과가 아니다.
 
