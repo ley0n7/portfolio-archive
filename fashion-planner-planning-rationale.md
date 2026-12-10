@@ -1,6 +1,6 @@
 # Fashion Planner: 기존 재고를 신상품 기획의 입력으로
 
-> **기획 의사결정 사례** · Fashion Planner
+> **기획 의사결정 사례** · [Fashion Planner](https://github.com/kg-trend)
 >
 > 트렌드 기반 신상품을 제안하는 데서 멈추지 않고, 기존 재고와 함께 선택될 수 있는 상품 구성까지 설계한 기획의 배경과 근거를 정리했다.
 
